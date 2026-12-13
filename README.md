@@ -36,12 +36,6 @@
 
 <br/><br/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=roovix369&theme=tokyonight" width="37%" height="200" />
-</p>
-
-<br/>
-
 ## Support
 
 - 💬 Ask about Roovix [Facebook](https://facebook.com/roovixx)
@@ -49,11 +43,6 @@
 - 📄 Know more about Roovix [Explore Website](https://www.roovix.com)
 
 <br/>
-
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=roovix369&" alt="roovix" /></p>
-
 
 <div align="center">
 <br/>
